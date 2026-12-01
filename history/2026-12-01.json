@@ -1,0 +1,72 @@
+{
+  "date": "2026-12-01",
+  "assets": [
+    {
+      "name": "Gold",
+      "pct_change": 0.47,
+      "zscore": 0.34,
+      "anomaly": false,
+      "last_price": 3683.0
+    },
+    {
+      "name": "Silver",
+      "pct_change": 3.39,
+      "zscore": 1.02,
+      "anomaly": false,
+      "last_price": 44.375
+    },
+    {
+      "name": "WTI Crude",
+      "pct_change": 1.09,
+      "zscore": 0.71,
+      "anomaly": false,
+      "last_price": 83.3
+    },
+    {
+      "name": "Brent Crude",
+      "pct_change": -6.9,
+      "zscore": -1.53,
+      "anomaly": true,
+      "last_price": 89.06
+    },
+    {
+      "name": "US Dollar Index",
+      "pct_change": -0.19,
+      "zscore": -0.84,
+      "anomaly": false,
+      "last_price": 104.195
+    },
+    {
+      "name": "US 10Y Yield",
+      "pct_change": -0.26,
+      "zscore": -0.17,
+      "anomaly": false,
+      "last_price": 4.923
+    },
+    {
+      "name": "VIX",
+      "pct_change": -3.46,
+      "zscore": -0.26,
+      "anomaly": false,
+      "last_price": 21.2
+    },
+    {
+      "name": "AUD/USD",
+      "pct_change": 0.14,
+      "zscore": 0.89,
+      "anomaly": false,
+      "last_price": 0.6657
+    },
+    {
+      "name": "ASX Materials (basket proxy)",
+      "pct_change": -0.14,
+      "zscore": null,
+      "anomaly": false,
+      "last_price": null
+    }
+  ],
+  "flagged": [
+    "Brent Crude"
+  ],
+  "digest": "### Dec 1 Cave Digest\n\n- Gold up = mild safe-money vibes (inflation-hedge demand ticking up)\n- Silver up sharply (+3.4%, more than g"
+}
