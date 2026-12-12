@@ -1,0 +1,75 @@
+{
+  "date": "2026-12-12",
+  "assets": [
+    {
+      "name": "Gold",
+      "pct_change": -0.06,
+      "zscore": 0.12,
+      "anomaly": false,
+      "last_price": 3743.7
+    },
+    {
+      "name": "Silver",
+      "pct_change": -1.39,
+      "zscore": -0.17,
+      "anomaly": false,
+      "last_price": 43.292
+    },
+    {
+      "name": "WTI Crude",
+      "pct_change": -5.75,
+      "zscore": -2.43,
+      "anomaly": true,
+      "last_price": 77.2
+    },
+    {
+      "name": "Brent Crude",
+      "pct_change": -6.0,
+      "zscore": -3.03,
+      "anomaly": true,
+      "last_price": 84.77
+    },
+    {
+      "name": "US Dollar Index",
+      "pct_change": -0.15,
+      "zscore": -0.91,
+      "anomaly": false,
+      "last_price": 105.51
+    },
+    {
+      "name": "US 10Y Yield",
+      "pct_change": -0.93,
+      "zscore": -0.7,
+      "anomaly": false,
+      "last_price": 4.883
+    },
+    {
+      "name": "VIX",
+      "pct_change": -11.36,
+      "zscore": -1.02,
+      "anomaly": false,
+      "last_price": 23.25
+    },
+    {
+      "name": "AUD/USD",
+      "pct_change": 0.51,
+      "zscore": 1.65,
+      "anomaly": true,
+      "last_price": 0.6526
+    },
+    {
+      "name": "ASX Materials (basket proxy)",
+      "pct_change": -3.79,
+      "zscore": null,
+      "anomaly": true,
+      "last_price": null
+    }
+  ],
+  "flagged": [
+    "WTI Crude",
+    "Brent Crude",
+    "AUD/USD",
+    "ASX Materials (basket proxy)"
+  ],
+  "digest": "### Dec 12 Cave Digest\n\n- Oil down ~6% \ud83d\udea9 = Gulf/Hormuz tensions easing, \"peace hopes\" + recovering Gulf exports cut the supply-risk premium (opposite of usual Mideast fear trade) \u2014 5 past crashes like this, mixed aftermath (once rebounded, once kept falling), no reliable pattern\n- Fear meter (VIX) down 11% = calm"
+}
