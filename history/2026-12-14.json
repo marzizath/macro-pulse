@@ -1,0 +1,70 @@
+{
+  "date": "2026-12-14",
+  "assets": [
+    {
+      "name": "Gold",
+      "pct_change": -0.78,
+      "zscore": -0.31,
+      "anomaly": false,
+      "last_price": 3714.6001
+    },
+    {
+      "name": "Silver",
+      "pct_change": -0.71,
+      "zscore": -0.02,
+      "anomaly": false,
+      "last_price": 42.985
+    },
+    {
+      "name": "WTI Crude",
+      "pct_change": 0.85,
+      "zscore": 0.61,
+      "anomaly": false,
+      "last_price": 77.86
+    },
+    {
+      "name": "Brent Crude",
+      "pct_change": -1.25,
+      "zscore": -0.3,
+      "anomaly": false,
+      "last_price": 83.71
+    },
+    {
+      "name": "US Dollar Index",
+      "pct_change": 0.19,
+      "zscore": 0.26,
+      "anomaly": false,
+      "last_price": 105.715
+    },
+    {
+      "name": "US 10Y Yield",
+      "pct_change": -0.93,
+      "zscore": -0.7,
+      "anomaly": false,
+      "last_price": 4.883
+    },
+    {
+      "name": "VIX",
+      "pct_change": -1.55,
+      "zscore": -0.24,
+      "anomaly": false,
+      "last_price": 22.89
+    },
+    {
+      "name": "AUD/USD",
+      "pct_change": 0.11,
+      "zscore": 0.76,
+      "anomaly": false,
+      "last_price": 0.65
+    },
+    {
+      "name": "ASX Materials (basket proxy)",
+      "pct_change": -0.58,
+      "zscore": null,
+      "anomaly": false,
+      "last_price": null
+    }
+  ],
+  "flagged": [],
+  "digest": ""
+}
