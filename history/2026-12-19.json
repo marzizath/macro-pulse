@@ -3,38 +3,38 @@
   "assets": [
     {
       "name": "Gold",
-      "pct_change": -1.59,
-      "zscore": -0.76,
+      "pct_change": -1.52,
+      "zscore": -0.73,
       "anomaly": false,
-      "last_price": 3675.1001
+      "last_price": 3677.8999
     },
     {
       "name": "Silver",
-      "pct_change": -0.5,
-      "zscore": -0.1,
+      "pct_change": -1.33,
+      "zscore": -0.31,
       "anomaly": false,
-      "last_price": 43.105
+      "last_price": 42.746
     },
     {
       "name": "WTI Crude",
-      "pct_change": -0.56,
-      "zscore": -0.19,
+      "pct_change": -0.32,
+      "zscore": -0.09,
       "anomaly": false,
-      "last_price": 81.05
+      "last_price": 81.25
     },
     {
       "name": "Brent Crude",
-      "pct_change": -1.59,
-      "zscore": -0.61,
+      "pct_change": 0.4,
+      "zscore": 0.2,
       "anomaly": false,
-      "last_price": 88.23
+      "last_price": 90.02
     },
     {
       "name": "US Dollar Index",
-      "pct_change": 0.37,
-      "zscore": 0.67,
+      "pct_change": 0.23,
+      "zscore": 0.31,
       "anomaly": false,
-      "last_price": 106.441
+      "last_price": 106.29
     },
     {
       "name": "US 10Y Yield",
