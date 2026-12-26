@@ -1,0 +1,72 @@
+{
+  "date": "2026-12-26",
+  "assets": [
+    {
+      "name": "Gold",
+      "pct_change": 0.78,
+      "zscore": 0.45,
+      "anomaly": false,
+      "last_price": 3646.7
+    },
+    {
+      "name": "Silver",
+      "pct_change": 2.32,
+      "zscore": 0.71,
+      "anomaly": false,
+      "last_price": 42.424
+    },
+    {
+      "name": "WTI Crude",
+      "pct_change": -0.44,
+      "zscore": -0.16,
+      "anomaly": false,
+      "last_price": 80.93
+    },
+    {
+      "name": "Brent Crude",
+      "pct_change": 0.17,
+      "zscore": 0.07,
+      "anomaly": false,
+      "last_price": 90.8
+    },
+    {
+      "name": "US Dollar Index",
+      "pct_change": -0.29,
+      "zscore": -1.14,
+      "anomaly": false,
+      "last_price": 106.06
+    },
+    {
+      "name": "US 10Y Yield",
+      "pct_change": 0.0,
+      "zscore": -0.13,
+      "anomaly": false,
+      "last_price": 5.028
+    },
+    {
+      "name": "VIX",
+      "pct_change": -5.48,
+      "zscore": -0.29,
+      "anomaly": false,
+      "last_price": 14.82
+    },
+    {
+      "name": "AUD/USD",
+      "pct_change": 0.35,
+      "zscore": 0.77,
+      "anomaly": false,
+      "last_price": 0.6526
+    },
+    {
+      "name": "ASX Materials (basket proxy)",
+      "pct_change": 3.0,
+      "zscore": null,
+      "anomaly": true,
+      "last_price": null
+    }
+  ],
+  "flagged": [
+    "ASX Materials (basket proxy)"
+  ],
+  "digest": "### Dec 26 Cave Digest\n\n- Gold up = safe-money vibes, helped by weaker dollar\n- Silver up (more than gold) = industrial demand vibes, gold/silver ratio falling = growth lean, not fear\n- Fear meter (VIX) down = calm, risk appetite holding\n- Oil flat = meh, no clear driver in headlines\n- Dollar down = likely lifting gold/silver/oil (USD-priced commodities get cheaper for foreign buyers)\n- AUD up slightly = mild, no China data in headlines to explain it"
+}
