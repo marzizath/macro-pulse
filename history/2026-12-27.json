@@ -1,0 +1,72 @@
+{
+  "date": "2026-12-27",
+  "assets": [
+    {
+      "name": "Gold",
+      "pct_change": 0.78,
+      "zscore": 0.45,
+      "anomaly": false,
+      "last_price": 3646.7
+    },
+    {
+      "name": "Silver",
+      "pct_change": 2.32,
+      "zscore": 0.71,
+      "anomaly": false,
+      "last_price": 42.424
+    },
+    {
+      "name": "WTI Crude",
+      "pct_change": -0.44,
+      "zscore": -0.16,
+      "anomaly": false,
+      "last_price": 80.93
+    },
+    {
+      "name": "Brent Crude",
+      "pct_change": 0.17,
+      "zscore": 0.07,
+      "anomaly": false,
+      "last_price": 90.8
+    },
+    {
+      "name": "US Dollar Index",
+      "pct_change": -0.29,
+      "zscore": -1.14,
+      "anomaly": false,
+      "last_price": 106.06
+    },
+    {
+      "name": "US 10Y Yield",
+      "pct_change": 0.0,
+      "zscore": -0.13,
+      "anomaly": false,
+      "last_price": 5.028
+    },
+    {
+      "name": "VIX",
+      "pct_change": -5.48,
+      "zscore": -0.29,
+      "anomaly": false,
+      "last_price": 14.82
+    },
+    {
+      "name": "AUD/USD",
+      "pct_change": 0.35,
+      "zscore": 0.77,
+      "anomaly": false,
+      "last_price": 0.6526
+    },
+    {
+      "name": "ASX Materials (basket proxy)",
+      "pct_change": 3.0,
+      "zscore": null,
+      "anomaly": true,
+      "last_price": null
+    }
+  ],
+  "flagged": [
+    "ASX Materials (basket proxy)"
+  ],
+  "digest": "### Dec 27 Cave Digest\n\n- Gold up = safe-money vibes (also helped by a softer dollar)\n- Silver up, outpacing gold = leaning toward growth/industrial demand signal, not just fear\n- Fear meter (VIX) down = calm, risk appetite holding up\n- Oil flat/mixed (WTI down, Brent up slightly) = no clear story in today's headlines, meh\n- Dollar down = weaker USD, a tailwind for gold/silver/AUD pricing\n- AUD/USD up = consistent with softer USD + calm risk mood\n- ASX Materials basket up 3% \ud83d\udea9 = happened 5 times before; prior episodes mostly kept drifting higher over following days, though one case fizzled near flat - no fresh news found to explain today's jump, worth treating as pattern-based not headline-driven\n\n**Watch:**\n- Whether ASX materials keep extending this run or stall like the Dec 3 episode\n- Any China demand data that could justify (or undercut) the AUD/materials strength\n- Oil headlines for Middle East/Hormuz risk that could reconnect gold-oil-USD moves"
+}
